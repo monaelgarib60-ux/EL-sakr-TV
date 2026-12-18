@@ -2,141 +2,106 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090b12">
-  <title>EL_sakr TV | عالم الترفيه</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090f">
+    <title>EL_sakr TV | عالم الترفيه</title>
+    <meta name="description" content="منصة EL_sakr TV للأفلام والمسلسلات العربية والأجنبية والرياضة.">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header class="navbar">
-  <a href="#" class="logo">EL_<span>SAKR</span> TV</a>
-  <nav>
-    <a href="#home">الرئيسية</a>
-    <a href="#movies">الأفلام</a>
-    <a href="#series">المسلسلات</a>
-    <a href="#arabic">عربي</a>
-    <a href="#sports">المباريات</a>
-  </nav>
-  <button class="search-btn" onclick="toggleSearch()">⌕</button>
+    <a href="#" class="logo">EL_sakr <span>TV</span></a>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#movies">الأفلام</a>
+        <a href="#series">المسلسلات</a>
+        <a href="#arabic">عربي</a>
+        <a href="#sports">المباريات</a>
+    </nav>
+
+    <div class="search-area">
+        <input id="searchInput" type="search" placeholder="ابحث عن فيلم أو مسلسل...">
+        <button id="searchButton">بحث</button>
+    </div>
 </header>
 
-<div class="search-box" id="searchBox">
-  <input id="searchInput" type="search"
-    placeholder="ابحث عن فيلم أو مسلسل...">
-</div>
+<main>
 
-<main id="home">
-
-<section class="hero">
-  <div class="hero-content">
-    <span class="tag">EL SAKR ORIGINAL</span>
-    <h1>عالم الترفيه<br><span>بين إيديك</span></h1>
-    <p>اكتشف أحدث الأفلام والمسلسلات العربية والعالمية
-       وتابع عالم الرياضة في مكان واحد.</p>
-    <a href="#movies" class="main-btn">اكتشف الآن ←</a>
-  </div>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="hero-label">مرحباً بك في</p>
+        <h1>EL_sakr <span>TV</span></h1>
+        <h2>كل الترفيه في مكان واحد</h2>
+        <p>اكتشف أحدث الأفلام والمسلسلات العربية والأجنبية.</p>
+        <a href="#movies" class="hero-button">استكشف الآن</a>
+    </div>
 </section>
 
 <section class="section" id="movies">
-  <div class="section-title">
-    <h2>🎬 أحدث الأفلام</h2>
-    <span>الأعمال الجديدة والقادمة</span>
-  </div>
-  <div class="cards" id="movieCards">
-    <article class="media-card">
-      <div class="poster poster1">NEW MOVIES</div>
-      <h3>أحدث الإصدارات</h3>
-      <p>أفلام جديدة</p>
-    </article>
-    <article class="media-card">
-      <div class="poster poster2">COMING SOON</div>
-      <h3>أفلام قادمة</h3>
-      <p>قريباً في السينما</p>
-    </article>
-  </div>
+    <div class="section-heading">
+        <h2>الأفلام</h2>
+        <span>اكتشف الأفلام</span>
+    </div>
+    <div class="cards-grid" id="movieCards">
+        <p>سيظهر المحتوى هنا بعد الاتصال بمصدر البيانات.</p>
+    </div>
 </section>
 
 <section class="section" id="series">
-  <div class="section-title">
-    <h2>📺 المسلسلات</h2>
-    <span>عالم من الحكايات</span>
-  </div>
-  <div class="cards">
-    <article class="media-card">
-      <div class="poster poster3">DRAMA</div>
-      <h3>مسلسلات دراما</h3>
-    </article>
-    <article class="media-card">
-      <div class="poster poster4">ACTION</div>
-      <h3>مسلسلات أكشن</h3>
-    </article>
-  </div>
+    <div class="section-heading">
+        <h2>المسلسلات الأجنبية</h2>
+    </div>
+    <div class="cards-grid" id="seriesCards">
+        <p>قريباً</p>
+    </div>
 </section>
 
 <section class="section" id="arabic">
-  <div class="section-title">
-    <h2>🇪🇬 المسلسلات العربية</h2>
-    <span>دراما من عالمنا العربي</span>
-  </div>
-  <div class="category-grid">
-    <a href="#egyptian">🇪🇬 مصرية</a>
-    <a href="#gulf">🇸🇦 خليجية</a>
-    <a href="#levant">🇸🇾 شامية</a>
-    <a href="#maghreb">🇲🇦 مغاربية</a>
-    <a href="#ramadan">🌙 رمضان</a>
-  </div>
-  <div class="cards">
-    <article class="media-card">
-      <div class="poster poster5">EGYPTIAN</div>
-      <h3>مسلسلات مصرية</h3>
-    </article>
-    <article class="media-card">
-      <div class="poster poster6">ARABIC</div>
-      <h3>مسلسلات عربية</h3>
-    </article>
-  </div>
+    <div class="section-heading">
+        <h2>المسلسلات العربية</h2>
+    </div>
+
+    <div class="category-grid">
+        <div class="category-card">المسلسلات المصرية</div>
+        <div class="category-card">المسلسلات الخليجية</div>
+        <div class="category-card">المسلسلات السورية واللبنانية</div>
+        <div class="category-card">المسلسلات المغاربية</div>
+        <div class="category-card">مسلسلات رمضان</div>
+    </div>
+
+    <div class="cards-grid" id="arabicSeriesCards">
+        <p>قريباً</p>
+    </div>
 </section>
 
-<section class="section sports" id="sports">
-  <div class="section-title">
-    <h2>⚽ عالم المباريات</h2>
-    <span>تابع المنافسات الرياضية</span>
-  </div>
-  <div class="sports-box">
-    <div class="live-indicator">● LIVE SPORTS</div>
-    <h2>كل المباريات في مكان واحد</h2>
-    <p>مواعيد المباريات والنتائج وروابط البث الرسمي المتاح.</p>
-    <a href="#fixtures" class="main-btn">استكشف المباريات</a>
-  </div>
-  <div id="fixtures" class="category-grid">
-    <a href="#football">⚽ كرة القدم</a>
-    <a href="#leagues">🏆 الدوريات</a>
-    <a href="#results">📊 النتائج</a>
-  </div>
-</section>
-
-<section class="section" id="football">
-  <div class="section-title">
-    <h2>⭐ تصفح حسب اهتمامك</h2>
-  </div>
-  <div class="category-grid">
-    <a href="#movies">أفلام أكشن</a>
-    <a href="#series">دراما</a>
-    <a href="#arabic">عربي</a>
-    <a href="#sports">رياضة</a>
-  </div>
+<section class="section" id="sports">
+    <div class="section-heading">
+        <h2>المباريات والرياضة</h2>
+    </div>
+    <div class="cards-grid" id="sportsCards">
+        <p>جاري تجهيز قسم الرياضة.</p>
+    </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="logo">EL_<span>SAKR</span> TV</div>
-  <p>منصتك لعالم الأفلام والمسلسلات والرياضة.</p>
-  <small>© 2026 EL_sakr TV</small>
+    <h2>EL_sakr TV</h2>
+    <p>منصة ترفيهية تجمع الأفلام والمسلسلات والرياضة.</p>
+    <p>© 2026 EL_sakr TV</p>
 </footer>
 
+<script src="config.js"></script>
+<script src="movies.js"></script>
+<script src="render.js"></script>
+<script src="details.js"></script>
+<script src="sports.js"></script>
 <script src="script.js"></script>
+<script src="app.js"></script>
+
 </body>
 </html>
